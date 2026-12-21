@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020"><title>DevMind 6.3 Atlas Pro</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header class="top"><a class="brand" href="#"><span class="mark">D</span><span>DEVMIND <small>6.3 ASTRA PRO</small></span></a><span class="local"><i></i> LOCAL ANALYSIS</span></header>
+<main>
+<section class="hero"><div class="eyebrow">CODEBASE INTELLIGENCE WORKSPACE</div><h1>Understand your code.<br><em>Change it with confidence.</em></h1><p>Static repository analysis, dependency mapping, maintainability signals, and change-impact estimates — without executing uploaded code.</p></section>
+<section class="upload panel" id="drop">
+<div class="uploadicon">↑</div><h2>Analyze a repository</h2><p>Choose a GitHub ZIP archive or drop it here. Your archive is processed locally by this server and is not sent to a third-party AI service.</p>
+<label class="filebutton">Choose ZIP archive<input id="file" type="file" accept=".zip,application/zip"></label><div class="muted" id="filename">ZIP only · up to 30 MB</div><div class="progress hidden" id="progress"><span></span></div><div id="error" class="error" role="alert"></div>
+</section>
+<section id="results" class="hidden">
+<div class="sectionhead"><div><div class="eyebrow">ANALYSIS REPORT</div><h2 id="projecttitle">Repository overview</h2></div><button id="export" class="secondary">Export JSON ↓</button></div>
+<div class="stats" id="stats"></div>
+<div class="columns">
+<div class="panel"><div class="panelhead"><h3>Findings</h3><span id="findingcount" class="pill">0</span></div><div id="findings" class="findings"></div></div>
+<div class="panel"><div class="panelhead"><h3>Change impact explorer</h3></div><p class="muted">Select a file to estimate which files may depend on it.</p><select id="changed"><option value="">Choose a file…</option></select><div id="impact" class="impact muted">No file selected.</div></div>
+</div>
+<div class="panel graphpanel"><div class="panelhead"><h3>Resolved dependency links</h3><span class="muted" id="edgecount"></span></div><div id="edges" class="edge-list"></div></div>
+<div class="panel"><div class="panelhead"><h3>Analyzed source files</h3><input id="filter" placeholder="Filter files…"></div><div id="filelist" class="file-list"></div></div>
+<div class="panel limitations"><h3>Interpretation & limitations</h3><ul id="limits"></ul></div>
+</section>
+<footer>DevMind 6.3 Atlas Pro · Static analysis only · No code execution · Open-source starter release</footer>
+</main><script src="/app.js" defer></script></body></html>
