@@ -24,3 +24,6 @@ packages = ["devmind"]
 include-package-data = true
 [tool.setuptools.package-data]
 devmind = ["../web/*"]
+
+[tool.vercel]
+entrypoint = "api.index:handler"
