@@ -1,9 +1,10 @@
 {
   "rewrites": [
-    { "source": "/", "destination": "/web/index.html" },
-    { "source": "/styles.css", "destination": "/web/styles.css" },
-    { "source": "/app.js", "destination": "/web/app.js" },
-    { "source": "/api/v1/analyze", "destination": "/api/analyze" },
-    { "source": "/api/v1/impact", "destination": "/api/impact" }
+    { "source": "/", "destination": "/api?route=home" },
+    { "source": "/index.html", "destination": "/api?route=index" },
+    { "source": "/styles.css", "destination": "/api?route=styles" },
+    { "source": "/app.js", "destination": "/api?route=app" },
+    { "source": "/api/v1/analyze", "destination": "/api?route=analyze" },
+    { "source": "/api/v1/impact", "destination": "/api?route=impact" }
   ]
 }
